@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="39" viewBox="0 0 126 39">
+<style>@media(prefers-reduced-motion:no-preference){.pen{stroke-dasharray:500;animation:sign 1.7s ease-out}@keyframes sign{from{stroke-dashoffset:500}to{stroke-dashoffset:0}}}</style>
+<rect x=".5" y=".5" width="125" height="38" rx="10" fill="#141315" stroke="#373238"/>
+<g transform="translate(12 8) scale(0.23) rotate(-9 50 50)"><path class="pen" d="M8 61C46 23 35 -1 23 15C13 29 4 85 31 68C56 52 46 26 28 47C10 70 54 74 73 37C71 60 59 94 43 90C27 85 64 73 92 52" fill="none" stroke="#70b981" stroke-width="4.2" stroke-linecap="round"/><circle cx="77" cy="20" r="5" fill="#70b981"/></g><text x="42" y="25" font-size="16" fill="#f3f3f3" font-family="Inter, Helvetica, Arial, sans-serif" >Portfolio</text></svg>
