@@ -34,7 +34,7 @@ Write to me on [LinkedIn](https://www.linkedin.com/in/bryan-duarte). I work remo
 
 **I reach for** Python, TypeScript, LangGraph, Pydantic AI, MCP, Claude Code, AWS, Bedrock, Terraform, PostgreSQL, pgvector and Langfuse.
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pen-repos-dark.svg"><img src="assets/pen-repos-light.svg" width="320" alt="Highlighted repositories"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pen-public-repos-dark.svg"><img src="assets/pen-public-repos-light.svg" width="398" alt="Highlighted public repositories"></picture></h3>
 
 <p align="center">
 <a href="https://github.com/i-have-a-noctule/ragson"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pen-repo-ragson-dark.svg"><img src="assets/pen-repo-ragson-light.svg" width="415" alt="Ragson. Compare RAG pipelines on quality, latency and cost. Python, TypeScript. Open the repository."></picture></a>
